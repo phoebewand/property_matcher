@@ -2,6 +2,15 @@ import os
 import pandas as pd
 import streamlit as st
 
+def normalize_date(date_value):
+    if pd.isna(date_value) or str(date_value).strip() == "":
+        return ""
+    try:
+        return pd.to_datetime(date_value).strftime("%m/%d/%Y")
+    except:
+        return str(date_value)
+
+
 # ---------- Basic page setup ----------
 st.set_page_config(page_title="Property Matcher", layout="wide")
 
@@ -112,6 +121,7 @@ with tabs[0]:
     units_df = load_csv(UNITS_FILE)
     edited_df = st.data_editor(units_df, use_container_width=True, num_rows="dynamic")
     if st.button("Save Units", type="primary"):
+        edited_df["Ready Date"] = edited_df["Ready Date"].apply(normalize_date)
         save_csv(edited_df, UNITS_FILE)
         st.success("Units updated successfully.")
         st.rerun()
