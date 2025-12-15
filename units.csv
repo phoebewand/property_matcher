@@ -3,3 +3,95 @@ Unit,Floor Plan,Direction,Floor,Ready Date
 102,Oxbow,Exterior South,1,
 103,Compass,Interior North,1,
 104,Curve,Exterior South,1,
+105,Revolve,Interior North,1
+106,Arc, Exterior South,1
+107,Arc, Exterior South,1
+108,Revolve,Interior North,1
+109,Arc,Exterior South,1
+110,Arc,Exterior South,1
+111,Compass,Interior North,1
+112,Compass,Interior North,1
+113,Arc,Exterior South,1
+114,Arc,Exterior South,1
+115,Wheel,Interior East,1
+116,Sprial,Exterior South,1
+117,Wreath,Exterior South,1
+118,Arc,Exterior West,1
+119,Curve,Exterior West,1
+120,Ringlet,Exterior West,1
+121,Compass,Interior East,1
+122,Compass,Interior East,1
+123,Ringlet,Exterior West,1
+124,Compass,Interior East,1
+125,Curve, Exterior West,1
+126,Ellipse,Exterior West,1
+127,Wheel,Interior East,1
+128,Compass,Interior South,1
+129,Compass,Interior South,1
+130,Revolve,Interior South,1
+131,Revolve,Interior South,1
+132,Compass,Interior South,1
+133,Helix,Interior South,1
+137,Cirque,Exterior West,1
+138,Bubble,Exterior West,1
+139,Bubble, Exterior West,1
+140,Sphere, Exterior West,1
+141,Orbit,Exterior North,1
+142,Orbit,Exterior North,1
+143,Orbit,Exterior North,1
+144,Orbit,Exterior North,1
+145,Vortex,Exterior North,1
+146,Vortex,Exterior North,1
+147,Orbit,Exterior North,1
+148,Coil, Exterior North,1
+201,Helix,Interior North,2
+202,Oxbow
+203,
+204,
+205,
+206,
+207,
+208,
+209,
+210,
+211,
+212,
+213,
+214,
+215,
+216,
+217,
+218,
+219,
+220,
+221,
+222,
+223,
+224,
+225,
+226,
+227,
+228,
+229,
+230,
+231,
+232,
+233,
+234,
+235,
+236,
+237,
+238,
+239,
+240,
+241,
+242,
+243,
+244,
+245,
+246,
+247,
+248,
+249,
+250,
+251,
