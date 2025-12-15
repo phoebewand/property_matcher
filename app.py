@@ -151,6 +151,7 @@ with tabs[2]:
     )
 
     if st.button("Save Waitlist", type="primary"):
+        edited_waitlist["Application Date"] = edited_waitlist["Application Date"].apply(normalize_date)
         save_csv(edited_waitlist, WAITLIST_FILE)
         st.success("Waitlist updated successfully.")
         st.rerun()
