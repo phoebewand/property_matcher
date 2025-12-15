@@ -126,6 +126,26 @@ with tabs[0]:
         st.success("Units updated successfully.")
         st.rerun()
 
+# Two‑step confirmation for resetting Ready Dates
+if "confirm_reset" not in st.session_state:
+    st.session_state.confirm_reset = False
+
+# Step 1: User clicks the reset button → show confirmation UI
+if st.button("Reset All Ready Dates"):
+    st.session_state.confirm_reset = True
+
+# Step 2: Only show the checkbox AFTER the button is pressed
+if st.session_state.confirm_reset:
+    st.warning("This will clear ALL Ready Dates. Check the box below to confirm.")
+    confirm = st.checkbox("Yes, clear all Ready Dates now")
+
+    if confirm:
+        edited_df["Ready Date"] = ""
+        save_csv(edited_df, UNITS_FILE)
+        st.success("All Ready Dates have been cleared.")
+        st.session_state.confirm_reset = False
+        st.rerun()
+
 # ---------- Notices Tab ----------
 with tabs[1]:
     st.subheader("Notices")
